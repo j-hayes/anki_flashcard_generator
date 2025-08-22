@@ -1,0 +1,69 @@
+<deck name="Chapter_2_Vocabulary">
+<fields>
+<text lang="el-GR" name="Text" sides="11"/>
+<text lang="en-US" name="Translation" sides="01"/>
+<tts lang="el-GR" name="speach"/>
+</fields>
+<cards>
+<card>
+    <text name="Text">ἄρτος, –ου, ὁ</text>
+    <text name="Translation"> bread </text>
+    <tts name="speach" lang="el-GR">ἄρτος</tts>
+</card>
+<card>
+    <text name="Text">βίος, –ου, ὁ</text>
+    <text name="Translation"> life </text>
+    <tts name="speach" lang="el-GR">βίος</tts>
+</card>
+<card>
+    <text name="Text">ἡδονή, –ῆς, ἡ</text>
+    <text name="Translation"> pleasure </text>
+    <tts name="speach" lang="el-GR">ἡδονή</tts>
+</card>
+<card>
+    <text name="Text">ὀργή, –ῆς, ἡ</text>
+    <text name="Translation"> anger </text>
+    <tts name="speach" lang="el-GR">ὀργή</tts>
+</card>
+<card>
+    <text name="Text">τιμή, –ῆς, ἡ</text>
+    <text name="Translation"> honor </text>
+    <tts name="speach" lang="el-GR">τιμή</tts>
+</card>
+<card>
+    <text name="Text">χρόνος, –ου, ὁ</text>
+    <text name="Translation"> time </text>
+    <tts name="speach" lang="el-GR">χρόνος</tts>
+</card>
+<card>
+    <text name="Text">ἀγαθός, –ή, –όν (adj.)</text>
+    <text name="Translation"> goodSentences ­25 </text>
+    <tts name="speach" lang="el-GR">ἀγαθός</tts>
+</card>
+<card>
+    <text name="Text">ἀθάνατος, –ον (adj.)</text>
+    <text name="Translation"> immortal </text>
+    <tts name="speach" lang="el-GR">ἀθάνατος</tts>
+</card>
+<card>
+    <text name="Text">κακός, –ή, –όν (adj.)</text>
+    <text name="Translation"> bad, base, evil </text>
+    <tts name="speach" lang="el-GR">κακός</tts>
+</card>
+<card>
+    <text name="Text">καλός, –ή, –όν (adj.)</text>
+    <text name="Translation"> beautiful, fine, noble </text>
+    <tts name="speach" lang="el-GR">καλός</tts>
+</card>
+<card>
+    <text name="Text">οὐ (adv.)</text>
+    <text name="Translation"> not </text>
+    <tts name="speach" lang="el-GR">οὐ (adv.)</tts>
+</card>
+<card>
+    <text name="Text">μή (adv.)</text>
+    <text name="Translation"> not </text>
+    <tts name="speach" lang="el-GR">μή (adv.)</tts>
+</card>
+</cards>
+</deck>

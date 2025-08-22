@@ -1,0 +1,84 @@
+<deck name="Chapter_4_Vocabulary">
+<fields>
+<text lang="el-GR" name="Text" sides="11"/>
+<text lang="en-US" name="Translation" sides="01"/>
+<tts lang="el-GR" name="speach"/>
+</fields>
+<cards>
+<card>
+    <text name="Text">ἄνθρωπος, –ου, ὁ</text>
+    <text name="Translation"> human being, person </text>
+    <tts name="speach" lang="el-GR">ἄνθρωπος</tts>
+</card>
+<card>
+    <text name="Text">ἐπιθυμία, –ας, ἡ</text>
+    <text name="Translation"> a desire, longing for (+ genitive) </text>
+    <tts name="speach" lang="el-GR">ἐπιθυμία</tts>
+</card>
+<card>
+    <text name="Text">καρδία, –ας, ἡ</text>
+    <text name="Translation"> heart </text>
+    <tts name="speach" lang="el-GR">καρδία</tts>
+</card>
+<card>
+    <text name="Text">καρπός, –οῦ, ὁ</text>
+    <text name="Translation"> fruit </text>
+    <tts name="speach" lang="el-GR">καρπός</tts>
+</card>
+<card>
+    <text name="Text">κύριος, –ου, ὁ</text>
+    <text name="Translation"> lord </text>
+    <tts name="speach" lang="el-GR">κύριος</tts>
+</card>
+<card>
+    <text name="Text">λίθος, –ου, ὁ</text>
+    <text name="Translation"> stone </text>
+    <tts name="speach" lang="el-GR">λίθος</tts>
+</card>
+<card>
+    <text name="Text">υἱός, –οῦ, ὁ</text>
+    <text name="Translation"> son </text>
+    <tts name="speach" lang="el-GR">υἱός</tts>
+</card>
+<card>
+    <text name="Text">ἀγαπητός, –ή, –όν (adj.)</text>
+    <text name="Translation"> beloved </text>
+    <tts name="speach" lang="el-GR">ἀγαπητός</tts>
+</card>
+<card>
+    <text name="Text">ἀναμάρτητος, –ον (adj.)</text>
+    <text name="Translation"> unerring; blameless, without sin </text>
+    <tts name="speach" lang="el-GR">ἀναμάρτητος</tts>
+</card>
+<card>
+    <text name="Text">δέ (conj.)</text>
+    <text name="Translation"> and, but </text>
+    <tts name="speach" lang="el-GR">δέ (conj.)</tts>
+</card>
+<card>
+    <text name="Text">εἰ</text>
+    <text name="Translation"> if </text>
+    <tts name="speach" lang="el-GR">εἰ</tts>
+</card>
+<card>
+    <text name="Text">βάλλω</text>
+    <text name="Translation"> to throw </text>
+    <tts name="speach" lang="el-GR">βάλλω</tts>
+</card>
+<card>
+    <text name="Text">γιγνώσκω (written γινώσκω in Koine)</text>
+    <text name="Translation"> to know </text>
+    <tts name="speach" lang="el-GR">γιγνώσκω (written γινώσκω in Koine)</tts>
+</card>
+<card>
+    <text name="Text">λέγω</text>
+    <text name="Translation"> to say, speak </text>
+    <tts name="speach" lang="el-GR">λέγω</tts>
+</card>
+<card>
+    <text name="Text">φέρω</text>
+    <text name="Translation"> to bear, endure; bring forth </text>
+    <tts name="speach" lang="el-GR">φέρω</tts>
+</card>
+</cards>
+</deck>

@@ -1,0 +1,10 @@
+<deck name="___DECK_NAME___">
+    <fields>
+        <text lang="el-GR" name="Text" sides="11"/>
+        <text lang="en-US" name="Translation" sides="01"/>
+        <tts lang="el-GR" name="speach"/>
+    </fields>
+    <cards>
+        ___CARDS___
+    </cards>
+</deck>

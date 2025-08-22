@@ -1,0 +1,5 @@
+<card>
+    <text name="Text">___TEXT___</text>
+    <text name="Translation"> ___Translation___ </text>
+    <tts name="speach" lang="el-GR">__SPEACH___</tts>
+</card>

@@ -1,0 +1,69 @@
+<deck name="Chapter_1_Vocabulary">
+<fields>
+<text lang="el-GR" name="Text" sides="11"/>
+<text lang="en-US" name="Translation" sides="01"/>
+<tts lang="el-GR" name="speach" sides="01"/>
+</fields>
+<cards>
+<card>
+    <text name="Text">ἀγάπη, –ης, ἡ</text>
+    <text name="Translation"> love </text>
+    <tts name="speach" lang="el-GR">ἀγάπη</tts>
+</card>
+<card>
+    <text name="Text">ἀλήθεια, –ας, ἡ</text>
+    <text name="Translation"> truth </text>
+    <tts name="speach" lang="el-GR">ἀλήθεια</tts>
+</card>
+<card>
+    <text name="Text">ἀρετή, –ῆς, ἡ</text>
+    <text name="Translation"> excellence, virtue </text>
+    <tts name="speach" lang="el-GR">ἀρετή</tts>
+</card>
+<card>
+    <text name="Text">βιβλίον, –ου, τό</text>
+    <text name="Translation"> book, scroll </text>
+    <tts name="speach" lang="el-GR">βιβλίον</tts>
+</card>
+<card>
+    <text name="Text">δῶρον, –ου, τό</text>
+    <text name="Translation"> gift </text>
+    <tts name="speach" lang="el-GR">δῶρον</tts>
+</card>
+<card>
+    <text name="Text">ἔργον, –ου, τό</text>
+    <text name="Translation"> work, deed </text>
+    <tts name="speach" lang="el-GR">ἔργον</tts>
+</card>
+<card>
+    <text name="Text">ζωή, –ῆς, ἡ</text>
+    <text name="Translation"> life </text>
+    <tts name="speach" lang="el-GR">ζωή</tts>
+</card>
+<card>
+    <text name="Text">θεός, –οῦ, ὁ</text>
+    <text name="Translation"> a god, God </text>
+    <tts name="speach" lang="el-GR">θεός</tts>
+</card>
+<card>
+    <text name="Text">λόγος, –ου, ὁ</text>
+    <text name="Translation"> word; reason </text>
+    <tts name="speach" lang="el-GR">λόγος</tts>
+</card>
+<card>
+    <text name="Text">νόμος, –ου, ὁ</text>
+    <text name="Translation"> law; custom </text>
+    <tts name="speach" lang="el-GR">νόμος</tts>
+</card>
+<card>
+    <text name="Text">σοφία, –ας, ἡ</text>
+    <text name="Translation"> wisdom </text>
+    <tts name="speach" lang="el-GR">σοφία</tts>
+</card>
+<card>
+    <text name="Text">φόβος, –ου, ὁ</text>
+    <text name="Translation"> fear </text>
+    <tts name="speach" lang="el-GR">φόβος</tts>
+</card>
+</cards>
+</deck>
